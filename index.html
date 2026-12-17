@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wheelchair Accessible Path Finder for IIT Bombay Campus</title>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="map" aria-label="Campus map"></div>
+  <main id="sheet">
+    <header><span aria-hidden="true">♿</span><h1>Wheelchair Accessible Path Finder for IIT Bombay Campus</h1></header>
+    <form id="form" autocomplete="off">
+      <div class="trip">
+        <input id="start" list="places" placeholder="From" aria-label="Start">
+        <input id="dest" list="places" placeholder="To" aria-label="Destination">
+        <button type="button" id="swap" aria-label="Swap start and destination">⇅</button>
+      </div>
+      <datalist id="places"></datalist>
+      <button class="go">Show route</button>
+    </form>
+    <div class="tools">
+      <button id="locate" type="button">Use my location</button>
+      <button id="report" type="button" aria-pressed="false">Report a blockage</button>
+    </div>
+    <p id="msg" role="status"></p>
+    <section id="result" hidden>
+      <div class="summary"><strong id="time"></strong><span id="len"></span></div>
+      <button id="speak" type="button">Read directions aloud</button>
+      <ol id="steps"></ol>
+    </section>
+    <p class="note">Slope and width are identical on every mapped path, so treat them as unsurveyed. Check conditions on site.</p>
+  </main>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="data/paths.js"></script>
+  <script src="data/buildings.js"></script>
+  <script src="routing.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

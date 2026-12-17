@@ -1,0 +1,693 @@
+{
+  "type": "FeatureCollection",
+  "name": "accessible_paths",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_name": "Path Segment 1",
+        "is_accessible": true,
+        "surface": "paved",
+        "slope_percentage": 2,
+        "width_meters": 1.5
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.910156272561679, 19.13431188132019],
+          [72.908368847841231, 19.13491608122569],
+          [72.908128349684418, 19.134979370214324],
+          [72.906109430947026, 19.1354666954268],
+          [72.905773999307272, 19.13554264221316],
+          [72.905660079127728, 19.13554264221316],
+          [72.9055967901391, 19.135276828460899],
+          [72.905495527757282, 19.135093290393865]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_name": "Path Segment 2",
+        "is_accessible": true,
+        "surface": "paved",
+        "slope_percentage": 2,
+        "width_meters": 1.5
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.914705010808689, 19.135990177674586],
+          [72.913417627079369, 19.135937784150716],
+          [72.912514768976095, 19.135960355603299],
+          [72.910663909864411, 19.136133403406426],
+          [72.910156272561679, 19.13431188132019]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_name": "Path Segment 3",
+        "is_accessible": true,
+        "surface": "paved",
+        "slope_percentage": 2,
+        "width_meters": 1.5
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.910156272561679, 19.13431188132019],
+          [72.910152290272549, 19.134297591929784],
+          [72.913312293633979, 19.133116352578011],
+          [72.913665913057756, 19.132995971497575],
+          [72.91367363958382, 19.133015903695235]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_name": "Path Segment 4",
+        "is_accessible": true,
+        "surface": "paved",
+        "slope_percentage": 2,
+        "width_meters": 1.5
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.910166255118412, 19.134308506934815],
+          [72.910156272561679, 19.13431188132019]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_name": "Path Segment 5",
+        "is_accessible": true,
+        "surface": "paved",
+        "slope_percentage": 2,
+        "width_meters": 1.5
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.912610364360063, 19.137675730314001],
+          [72.912731612356623, 19.137811528070138],
+          [72.912877109952476, 19.137733929352347],
+          [72.912858612465172, 19.137539705735691]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_name": "Path Segment 6",
+        "is_accessible": true,
+        "surface": "paved",
+        "slope_percentage": 2,
+        "width_meters": 1.5
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.9126978460353, 19.138262309858948],
+          [72.912522948943774, 19.138174861313189],
+          [72.912479224670889, 19.138110560911894],
+          [72.912425212333815, 19.13793051978827],
+          [72.912466364590642, 19.137819923098046],
+          [72.912594965393225, 19.1376836062473],
+          [72.912723566195808, 19.137580725605229],
+          [72.912772434500795, 19.137547289396558],
+          [72.912858612465172, 19.137539705735691]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_name": "Path Segment 7",
+        "is_accessible": true,
+        "surface": "paved",
+        "slope_percentage": 2,
+        "width_meters": 1.5
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.912858612465172, 19.137539705735691],
+          [72.91285771027303, 19.137530232718142]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_name": "Path Segment 8",
+        "is_accessible": true,
+        "surface": "paved",
+        "slope_percentage": 2,
+        "width_meters": 1.5
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.912858612465172, 19.137539705735691],
+          [72.913093936507266, 19.137518997219988],
+          [72.913186529085138, 19.137482988995263],
+          [72.913402578433477, 19.13730551988769],
+          [72.914364512436848, 19.137462412866849],
+          [72.914662866298841, 19.137740190600439],
+          [72.914724594684088, 19.137778770841216],
+          [72.9148094712138, 19.137786486889372],
+          [72.914948360080587, 19.137763338744907],
+          [72.91501780451398, 19.137717042455975],
+          [72.91516440942894, 19.137650170038629],
+          [72.914994656369515, 19.137140910860378],
+          [72.914902063791658, 19.13675253643656],
+          [72.914711723694055, 19.135990450873408],
+          [72.914705010808689, 19.135990177674586]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_name": "Path Segment 9",
+        "is_accessible": true,
+        "surface": "paved",
+        "slope_percentage": 2,
+        "width_meters": 1.5
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.913657024897347, 19.133022052437472],
+          [72.91367363958382, 19.133015903695235]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_name": "Path Segment 10",
+        "is_accessible": true,
+        "surface": "paved",
+        "slope_percentage": 2,
+        "width_meters": 1.5
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.91367363958382, 19.133015903695235],
+          [72.914185056467133, 19.134335211017419],
+          [72.914194019081975, 19.134335855037648]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_name": "Path Segment 11",
+        "is_accessible": true,
+        "surface": "paved",
+        "slope_percentage": 2,
+        "width_meters": 1.5
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.91367363958382, 19.133015903695235],
+          [72.914682861927488, 19.132642411961754],
+          [72.915022115118546, 19.132351623512271],
+          [72.915224051541799, 19.13190736338111],
+          [72.915282700334913, 19.13131501057072]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_name": "Path Segment 12",
+        "is_accessible": true,
+        "surface": "paved",
+        "slope_percentage": 2,
+        "width_meters": 1.5
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.915383119054766, 19.129542588121151],
+          [72.914929424456048, 19.129556766077357],
+          [72.914837267740694, 19.129485876296311],
+          [72.914610420441335, 19.129471698340101],
+          [72.914404840076301, 19.129471698340101],
+          [72.914341039273353, 19.129365363668526],
+          [72.914333950295244, 19.129202317172115],
+          [72.914319772339041, 19.129010914763285],
+          [72.914319772339041, 19.128734444617198],
+          [72.914227615623673, 19.128684821770463],
+          [72.913972412411894, 19.128698999726673],
+          [72.913830632849809, 19.128698999726673],
+          [72.91385189978412, 19.128833690310664]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_name": "Path Segment 13",
+        "is_accessible": true,
+        "surface": "paved",
+        "slope_percentage": 2,
+        "width_meters": 1.5
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.914194019081975, 19.134335855037648],
+          [72.914191438235079, 19.134329285609187]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_name": "Path Segment 14",
+        "is_accessible": true,
+        "surface": "paved",
+        "slope_percentage": 2,
+        "width_meters": 1.5
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.914194019081975, 19.134335855037648],
+          [72.915441533994183, 19.134425496827745],
+          [72.915441533994183, 19.133620448352332],
+          [72.917036583309951, 19.133733305615241],
+          [72.91708912716804, 19.132906615581337]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_name": "Path Segment 15",
+        "is_accessible": true,
+        "surface": "paved",
+        "slope_percentage": 2,
+        "width_meters": 1.5
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.914705010808689, 19.135990177674586],
+          [72.914564882064454, 19.135279869902149],
+          [72.914194019081975, 19.134335855037648]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_name": "Path Segment 16",
+        "is_accessible": true,
+        "surface": "paved",
+        "slope_percentage": 2,
+        "width_meters": 1.5
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.914589131663774, 19.13528471982201],
+          [72.914739479179488, 19.1352604702227],
+          [72.914899526534938, 19.135294419661733],
+          [72.915025624451346, 19.135386568139115],
+          [72.915190521726657, 19.1355417655747],
+          [72.915282670204036, 19.13576001196849],
+          [72.915412285382502, 19.135949805622666]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_name": "Path Segment 17",
+        "is_accessible": true,
+        "surface": "paved",
+        "slope_percentage": 2,
+        "width_meters": 1.5
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.914705529740459, 19.13599280812187],
+          [72.914705010808689, 19.135990177674586]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_name": "Path Segment 18",
+        "is_accessible": true,
+        "surface": "paved",
+        "slope_percentage": 2,
+        "width_meters": 1.5
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.915282700334913, 19.13131501057072],
+          [72.915276784383181, 19.131314832647359]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_name": "Path Segment 19",
+        "is_accessible": true,
+        "surface": "paved",
+        "slope_percentage": 2,
+        "width_meters": 1.5
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.916219618471132, 19.131343188559779],
+          [72.915282700334913, 19.13131501057072]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_name": "Path Segment 20",
+        "is_accessible": true,
+        "surface": "paved",
+        "slope_percentage": 2,
+        "width_meters": 1.5
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.915282700334913, 19.13131501057072],
+          [72.915385600680409, 19.130275717081219],
+          [72.915388803101962, 19.127815027336148],
+          [72.915559289997859, 19.127224006097009],
+          [72.915968458548036, 19.126451132168903],
+          [72.916491285028826, 19.125144065966953]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_name": "Path Segment 21",
+        "is_accessible": true,
+        "surface": "paved",
+        "slope_percentage": 2,
+        "width_meters": 1.5
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.915412285382502, 19.135949805622666],
+          [72.915377437308919, 19.135930203581275]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_name": "Path Segment 22",
+        "is_accessible": true,
+        "surface": "paved",
+        "slope_percentage": 2,
+        "width_meters": 1.5
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.915388803101948, 19.129553993674389],
+          [72.916854990406748, 19.129565359467449],
+          [72.916842155565604, 19.129623116252553]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_name": "Path Segment 23",
+        "is_accessible": true,
+        "surface": "paved",
+        "slope_percentage": 2,
+        "width_meters": 1.5
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.91600694912799, 19.132846051918005],
+          [72.915418563945281, 19.132803518049379],
+          [72.915411474967172, 19.13290985272095]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_name": "Path Segment 24",
+        "is_accessible": true,
+        "surface": "paved",
+        "slope_percentage": 2,
+        "width_meters": 1.5
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.915418520943206, 19.135953313125565],
+          [72.915412285382502, 19.135949805622666]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_name": "Path Segment 25",
+        "is_accessible": true,
+        "surface": "paved",
+        "slope_percentage": 2,
+        "width_meters": 1.5
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.915412285382502, 19.135949805622666],
+          [72.91541846796018, 19.135958858682834],
+          [72.915418520943206, 19.135953313125565]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_name": "Path Segment 26",
+        "is_accessible": true,
+        "surface": "paved",
+        "slope_percentage": 2,
+        "width_meters": 1.5
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.915434266274232, 19.134429918897304],
+          [72.916820893027591, 19.134429918897304],
+          [72.918434835642174, 19.134407187311183],
+          [72.918127959229537, 19.13465723475851],
+          [72.918071130264238, 19.134816355861357],
+          [72.918037032885053, 19.136305274752267],
+          [72.916968648337388, 19.136237079993904],
+          [72.915922995375823, 19.136237079993904],
+          [72.915418520943206, 19.135953313125565]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_name": "Path Segment 27",
+        "is_accessible": true,
+        "surface": "paved",
+        "slope_percentage": 2,
+        "width_meters": 1.5
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.915418520943206, 19.135953313125565],
+          [72.915433017719764, 19.134435983846153]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_name": "Path Segment 28",
+        "is_accessible": true,
+        "surface": "paved",
+        "slope_percentage": 2,
+        "width_meters": 1.5
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.916224309951005, 19.130461922323345],
+          [72.916678776546789, 19.130475949070128],
+          [72.916670360498713, 19.130680739573162],
+          [72.916706830040354, 19.130680739573162]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_name": "Path Segment 29",
+        "is_accessible": true,
+        "surface": "paved",
+        "slope_percentage": 2,
+        "width_meters": 1.5
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.916842155565604, 19.129623116252553],
+          [72.916820893027591, 19.129576725260513]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_name": "Path Segment 30",
+        "is_accessible": true,
+        "surface": "paved",
+        "slope_percentage": 2,
+        "width_meters": 1.5
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.917252793163883, 19.130179112292712],
+          [72.917252793163883, 19.130008625396808],
+          [72.91694591675126, 19.129849504293961],
+          [72.916842155565604, 19.129623116252553]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_name": "Path Segment 31",
+        "is_accessible": true,
+        "surface": "paved",
+        "slope_percentage": 2,
+        "width_meters": 1.5
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.916842155565604, 19.129623116252553],
+          [72.916832258820619, 19.129667651604993],
+          [72.916207140202303, 19.130008625396805],
+          [72.916252603374545, 19.131338423184872],
+          [72.916150311237004, 19.131668031183626],
+          [72.916070750685577, 19.132099931319921],
+          [72.916013921720278, 19.132838707868846],
+          [72.91708912716804, 19.132906615581337]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_name": "Path Segment 32",
+        "is_accessible": true,
+        "surface": "paved",
+        "slope_percentage": 2,
+        "width_meters": 1.5
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.919003125295163, 19.129553993674392],
+          [72.916866356199804, 19.129553993674392]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_name": "Path Segment 33",
+        "is_accessible": true,
+        "surface": "paved",
+        "slope_percentage": 2,
+        "width_meters": 1.5
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.91708912716804, 19.132906615581337],
+          [72.917093672061014, 19.132906902627209]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_name": "Path Segment 34",
+        "is_accessible": true,
+        "surface": "paved",
+        "slope_percentage": 2,
+        "width_meters": 1.5
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.91708912716804, 19.132906615581337],
+          [72.917262297835777, 19.130182063742396]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_name": "Path Segment 35",
+        "is_accessible": true,
+        "surface": "paved",
+        "slope_percentage": 2,
+        "width_meters": 1.5
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.917116403647128, 19.132997828971693],
+          [72.918002935505839, 19.133031926350874],
+          [72.917991569712783, 19.131986273389316],
+          [72.918844004192309, 19.132020370768497],
+          [72.919094051639647, 19.128519706505895],
+          [72.919264538535558, 19.128349219609987]
+        ]
+      }
+    }
+  ]
+}
